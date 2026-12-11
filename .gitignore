@@ -1,0 +1,16 @@
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+venv/
+
+# Local vector database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private documents
+*.pdf

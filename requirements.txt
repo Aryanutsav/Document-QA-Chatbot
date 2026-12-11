@@ -1,0 +1,6 @@
+streamlit==1.68.0
+pypdf==7.3.1
+langchain-text-splitters==1.2.0
+google-genai==3.9.0
+chromadb==1.5.9
+python-dotenv==1.2.4
